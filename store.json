@@ -1,0 +1,20 @@
+{
+  "name": "喵伴启",
+  "description": "智能软件联动启动器：A 程序打开时自动启动 B，支持多任务与智能触发条件。",
+  "version": "1.0.4",
+  "platforms": [
+    "pc"
+  ],
+  "category": "系统工具",
+  "icon": "🚀",
+  "color": "#7C5CFC",
+  "tags": [
+    "联动启动",
+    "多任务",
+    "触发器"
+  ],
+  "homepage": "https://github.com/H-ZHOWEI/miaobanqi",
+  "fallback": {
+    "pc": "dist/MiaoBanQi.exe"
+  }
+}
