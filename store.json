@@ -16,5 +16,6 @@
   "homepage": "https://github.com/H-ZHOWEI/miaobanqi",
   "fallback": {
     "pc": "dist/MiaoBanQi.exe"
-  }
+  },
+  "release_date": "2026-11-26"
 }
